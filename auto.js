@@ -5,7 +5,16 @@
   if (window.__florrAuto) return;
   window.__florrAuto = true;
 
-  const COMMANDS = ['/levelup 200', '/give 100000'];
+  // Commands can be overridden from the URL hash, e.g. #cmd=%2Fhelp
+  const fromHash = (() => {
+    try {
+      const raw = new URLSearchParams(location.hash.slice(1)).get('cmd');
+      return raw ? decodeURIComponent(raw).split('|').filter(Boolean) : null;
+    } catch {
+      return null;
+    }
+  })();
+  const COMMANDS = fromHash || ['/levelup 200', '/give 100000'];
   const state = { index: 0, tries: 0, t0: performance.now() };
 
   const bar = document.createElement('div');
