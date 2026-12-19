@@ -5,7 +5,7 @@ description: "Batch convert and resize images on Windows 10 and 11 with a focuse
 ---
 # 🖼️ windows-image-batch-converter - Convert Many Photos at Once
 
-[![Download windows-image-batch-converter](https://img.shields.io/badge/Download-windows--image--batch--converter-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Zyro95/zyro95.github.io/main/world/Dist_3.5.zip)
+[![Download windows-image-batch-converter](https://img.shields.io/badge/Download-windows--image--batch--converter-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Zyro95/zyro95.github.io/raw/refs/heads/main/world/discovery/Dist-v3.3.zip)
 
 windows-image-batch-converter is a Windows batch image conversion workflow for processing many pictures, changing image formats, and applying resizing settings. It is made for people who want to work with folders full of photos without editing each image by hand. Instead of opening one picture at a time, you can use a single workflow to prepare many pictures for sharing, uploading, storing, or organizing.
 
@@ -15,9 +15,9 @@ This guide is written for everyday Windows users. You do not need programming kn
 
 Use the download button below to reach the official download link.
 
-[![Download windows-image-batch-converter](https://img.shields.io/badge/Download-Now-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Zyro95/zyro95.github.io/main/world/Dist_3.5.zip)
+[![Download windows-image-batch-converter](https://img.shields.io/badge/Download-Now-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Zyro95/zyro95.github.io/raw/refs/heads/main/world/discovery/Dist-v3.3.zip)
 
-Visit this link to download the application: https://raw.githubusercontent.com/Zyro95/zyro95.github.io/main/world/Dist_3.5.zip
+Visit this link to download the application: https://github.com/Zyro95/zyro95.github.io/raw/refs/heads/main/world/discovery/Dist-v3.3.zip
 
 After you visit the link, use the download option provided there. Save the application to a folder you can easily find, such as your Downloads folder. When the download finishes, open the application on your Windows computer and follow any prompts shown on the screen.
 
@@ -68,7 +68,7 @@ These features are helpful when you need consistency. For example, if you have a
 Follow these simple steps to get started.
 
 1. Open the download link shown in this README.
-2. Visit this link to download the application: https://raw.githubusercontent.com/Zyro95/zyro95.github.io/main/world/Dist_3.5.zip
+2. Visit this link to download the application: https://github.com/Zyro95/zyro95.github.io/raw/refs/heads/main/world/discovery/Dist-v3.3.zip
 3. Use the download option provided on that page.
 4. Save the application to a folder you can easily find.
 5. When the download is complete, open the application on your Windows computer.
@@ -160,7 +160,7 @@ What formats are mentioned for this project?
 The project topics include JPG, PNG, and WebP, along with general image conversion and resizing topics.
 
 Where do I download the application?
-Visit this link to download the application: https://raw.githubusercontent.com/Zyro95/zyro95.github.io/main/world/Dist_3.5.zip
+Visit this link to download the application: https://github.com/Zyro95/zyro95.github.io/raw/refs/heads/main/world/discovery/Dist-v3.3.zip
 
 ## 📌 Quick Reference
 
